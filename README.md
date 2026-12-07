@@ -1,1 +1,1 @@
-# protein2
+Upload all files in this folder to the root of your GitHub repository. Keep photos_*.zip intact (do not extract them). Deploy app.py on Streamlit Community Cloud. Fictional school demonstration; no real orders.
